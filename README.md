@@ -34,7 +34,7 @@ A localized earthquake early warning prototype designed to detect ground vibrati
 Prototype development and testing.
 
 ## Patent Information
-Patent application published in 2026.
+Patent application filed and published in 2026.
 
 ## Future Enhancements
 - Automated voice-call alerts during critical warning conditions
