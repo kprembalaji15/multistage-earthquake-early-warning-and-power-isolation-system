@@ -34,4 +34,4 @@ Patent application filed and published in 2026.
 - Extended testing under different ground-vibration conditions
 
 ## Disclaimer
-This is an experimental prototype and is not a certified earthquake prediction or life-safety system.
+Prototype under development. Not certified for life-safety use.
