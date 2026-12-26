@@ -22,14 +22,6 @@ A localized earthquake early warning prototype designed to detect ground vibrati
 - I2C communication
 - ThingsBoard IoT platform
 
-## Repository Structure
-- `code/` - Arduino source code
-- `images/` - circuit diagram and prototype photos
-
-## Images
-![Circuit diagram](images/circuit.jpg)
-![Prototype](images/prototype.jpg)
-
 ## Project Status
 Prototype development and testing.
 
